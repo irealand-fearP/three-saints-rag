@@ -5,6 +5,9 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/irealand-fearP/three-saints-rag/blob/main/notebook/Three_Saints_RAG.ipynb)
 
+<img width="1536" height="1024" alt="Three_Saints_image_v2_zep" src="https://github.com/user-attachments/assets/67e9dd7c-3a29-45cf-8125-a8c42e3153ca" />
+
+
 하나의 고민을 입력하면 **세 명의 가상 현자**(Bible Saint · Buddhist Saint · Humanist Saint)가
 각자의 경전·고전에서 근거를 찾아, 공통점 · 차이점 · 현대적 실천 원칙까지 비교해 답합니다.
 
