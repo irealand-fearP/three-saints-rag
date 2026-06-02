@@ -3,6 +3,8 @@
 > 성경 · 불경 · 유학을 비교해 인생 고민에 답하는 RAG 상담 도슨트
 > AIFFEL DLthon2 팀 프로젝트
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/irealand-fearP/three-saints-rag/blob/main/notebook/Three_Saints_RAG.ipynb)
+
 하나의 고민을 입력하면 **세 명의 가상 현자**(Bible Saint · Buddhist Saint · Humanist Saint)가
 각자의 경전·고전에서 근거를 찾아, 공통점 · 차이점 · 현대적 실천 원칙까지 비교해 답합니다.
 
@@ -108,7 +110,8 @@
 | 대표답변 | 2.95 | 4.66 | +1.71 |
 | **전체** | **2.19** | **4.47** | **+2.27** |
 
-![Before vs After](docs/images/chart_bar.png)
+![Before vs After — 종합 점수 (Bar)](docs/images/chart_bar.png)
+![영역별 Before vs After (Radar)](docs/images/chart_radar.png)
 
 **핵심 발견**: Before에서 가장 약했던 관점(불경·유학)일수록 GPT 적용 후 개선폭이 가장 컸습니다.
 → GPT가 세 관점의 균형을 맞췄음을 정량적으로 확인.
