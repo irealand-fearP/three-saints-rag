@@ -1,0 +1,9 @@
+# Three Saints RAG — 의존성
+openai>=1.0.0
+rank-bm25
+scikit-learn
+gradio
+pandas
+numpy
+matplotlib
+huggingface_hub

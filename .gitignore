@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 환경/키
+.env
+*.key
+openai_key*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 임시 데이터/모델 캐시
+*.pkl
+dataset/
+/content/
